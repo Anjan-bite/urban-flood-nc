@@ -7,9 +7,8 @@ dependencies:
   - pandas
   - scipy
   - matplotlib
-  - seaborn
+  - geopandas
   - jupyterlab
   - pip
   - pip:
       - dataretrieval
-      - pymannkendall
